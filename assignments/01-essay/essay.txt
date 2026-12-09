@@ -1,0 +1,9 @@
+The Singularity as a Slope
+
+Vernor Vinge imagined the Singularity as a point at which superhuman intelligence would accelerate beyond human prediction. I think that image remains useful, but incomplete. At the end of his 2005–2030 window, I do not see a single moment when a machine woke up. I see a quieter change: generated systems can now write, summarize, recommend, evaluate, and imitate a voice at a speed that makes their output easy to accept before it is understood.
+
+For this project, I gave Vinge’s essay and the same prompt to four language models. Their first responses were distinct. One became self-reflective, one made a careful summary, one built an exhaustive procedure, and one turned the problem toward public institutions. After the models read one another, their voices began to merge. They repeated the same phrases, confused the ownership of a text, and treated convergence as insight. The exchange did not prove that machines have independent minds. It showed how quickly fluent language can gain authority when its origin becomes hard to track.
+
+This changes what “survival” means. Biological survival is too weak a standard. We need to preserve the ability to ask where a claim came from, inspect the conditions behind a recommendation, and refuse an answer that does not deserve trust. Vinge’s Intelligence Amplification remains valuable when technology expands human judgment rather than replacing it. That requires systems with source records, clear limits, meaningful appeal, and access that does not belong only to wealthy companies or states.
+
+I also keep Good’s Meta-Golden Rule: treat beings with less power as you would hope more powerful beings will treat you. I do not know what future minds will be. Under that uncertainty, care is a better guide than confidence. The post-human era may arrive as a slope rather than a cliff. Our task is to notice each small handoff of judgment and decide which ones we are willing to make.
